@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBook Kost</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Navbar -->
+<header class="navbar">
+    <h1 class="nama-kosan">Kost Betah</h1>
+    <button id="burger" class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+
+<!-- Sidebar untuk lantai -->
+<aside id="sidebar" class="sidebar">
+    <h3>Pilih Lantai</h3>
+    <button class="lantai-btn" data-lantai="1">Lantai 1</button>
+    <button class="lantai-btn" data-lantai="2">Lantai 2</button>
+    <button class="lantai-btn" data-lantai="3">Lantai 3</button>
+</aside>
+
+<!-- Kontainer kamar -->
+<main>
+    <div id="gridKamar" class="grid-kamar"></div>
+</main>
+
+<!-- Popup Form -->
+<div id="popupForm" class="popup">
+    <div class="popup-content">
+        <h2>Daftar Penghuni</h2>
+        <form id="formPenyewa">
+            <input type="text" id="nama" placeholder="Nama Penyewa" required>
+            <input type="text" id="no_telp" placeholder="Nomor Telepon" required>
+            <input type="date" id="tanggal_sewa" required>
+            <input type="number" id="lama_tinggal" placeholder="Lama Tinggal (bulan)" required>
+            <button type="submit">Confirm</button>
+            <button type="button" id="cancelForm">Batal</button>
+        </form>
+    </div>
+</div>
+
+<!-- Popup Detail Penghuni -->
+<div id="popupDetail" class="popup">
+    <div class="popup-content">
+        <h2>Identitas Penghuni</h2>
+        <p id="detailNama"></p>
+        <p id="detailTelp"></p>
+        <p id="detailTanggal"></p>
+        <p id="detailLama"></p>
+        <div class="popup-actions">
+            <button id="kosongkanKamar">Kosongkan Kamar</button>
+            <button id="closeDetail">Tutup</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
